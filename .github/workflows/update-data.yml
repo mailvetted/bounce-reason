@@ -1,0 +1,25 @@
+# Weekly refresh of the bundled data from Mailvetted's open data. A change is committed; publish a release to ship it.
+name: Update data
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/build-data.py || echo "::warning::Open data not reachable; keeping the current data."
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm test
+        working-directory: js
+      - run: |
+          git diff --quiet && { echo "No changes"; exit 0; }
+          git config user.name "mailvetted-bot"
+          git config user.email "bot@mailvetted.com"
+          git commit -am "Update bounce data"
+          git push

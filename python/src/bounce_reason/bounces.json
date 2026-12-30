@@ -1,0 +1,810 @@
+{
+ "source": "https://mailvetted.com/open-data (CC BY 4.0)",
+ "codes": [
+  {
+   "code": "421",
+   "enhanced": "4.7.0",
+   "also": [],
+   "kind": "soft",
+   "action": "retry",
+   "url": "https://mailvetted.com/bounce-codes/421-4-7-0",
+   "en": {
+    "title": "421 4.7.0: Temporary deferral (Yahoo TSS04, TSS09)",
+    "summary": "421 4.7.0 means the receiving server isn't accepting your mail for now. What Yahoo's TSS04 and TSS09 codes mean, and which one clears and which doesn't."
+   },
+   "tr": {
+    "title": "421 4.7.0: Geçici erteleme (Yahoo TSS04, TSS09)",
+    "summary": "421 4.7.0, alıcı sunucunun maillerinizi şimdilik kabul etmediğini söyler. Yahoo'nun TSS04 ve TSS09 kodları ne demek, hangisi geçer, hangisi geçmez?"
+   },
+   "examples": [
+    "421 4.7.0 [TSS04] Messages from 203.0.113.10 temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see https://postmaster.yahooinc.com/error-codes",
+    "421 4.7.0 [TSS09] All messages from 203.0.113.10 will be permanently deferred; Retrying will NOT succeed. See https://postmaster.yahooinc.com/error-codes",
+    "421-4.7.0 Try again later, closing connection."
+   ]
+  },
+  {
+   "code": "421",
+   "enhanced": "4.7.28",
+   "also": [],
+   "kind": "soft",
+   "action": "retry",
+   "url": "https://mailvetted.com/bounce-codes/421-4-7-28",
+   "en": {
+    "title": "421 4.7.28: Gmail temporarily rate-limited your IP for spam",
+    "summary": "421 4.7.28 means Gmail saw an unusual rate of unwanted mail from your IP and temporarily rate-limited your sending. Why it happens, how long it lasts, and how to recover."
+   },
+   "tr": {
+    "title": "421 4.7.28: Gmail spam yüzünden IP'nizi yavaşlattı",
+    "summary": "421 4.7.28, Gmail'in IP'nizden gelen maillerde olağandışı spam oranı gördüğü için gönderiminizi geçici olarak sınırladığını söyler. Neden olur, ne kadar sürer, nasıl düzelir?"
+   },
+   "examples": [
+    "421-4.7.28 [203.0.113.10] Gmail has detected an unusual rate of unsolicited mail originating from your IP address. To protect our users from spam, mail sent from your IP address has been temporarily rate limited. For more information, go to https://support.google.com/mail/?p=UnsolicitedRateLimitError"
+   ]
+  },
+  {
+   "code": "451",
+   "enhanced": "4.7.1",
+   "also": [
+    "4.2.0"
+   ],
+   "kind": "soft",
+   "action": "retry",
+   "url": "https://mailvetted.com/bounce-codes/451-4-7-1",
+   "en": {
+    "title": "451 4.7.1: Greylisting, try again shortly",
+    "summary": "451 4.7.1 and 450 4.2.0 \"Greylisted\" mean the receiving server deliberately turned away the first message from an unknown sender and expects a retry. Should you worry?"
+   },
+   "tr": {
+    "title": "451 4.7.1: Greylisting (gri liste), birazdan tekrar deneyin",
+    "summary": "451 4.7.1 ve 450 4.2.0 \"Greylisted\", alıcı sunucunun tanımadığı göndericiden gelen ilk maili bilerek geri çevirip tekrar denemesini beklediğini söyler. Endişelenmeli misiniz?"
+   },
+   "examples": [
+    "450 4.2.0 <name@example.com>: Recipient address rejected: Greylisted, see http://postgrey.schweikert.ch/help/example.com.html",
+    "451 Internal resource temporarily unavailable",
+    "451 4.7.1 Greylisting in action, please come back later"
+   ]
+  },
+  {
+   "code": "451",
+   "enhanced": "4.7.650",
+   "also": [
+    "4.7.500"
+   ],
+   "kind": "soft",
+   "action": "retry",
+   "url": "https://mailvetted.com/bounce-codes/451-4-7-650",
+   "en": {
+    "title": "451 4.7.650: Outlook temporary limit due to IP reputation",
+    "summary": "451 4.7.650 means Outlook.com temporarily rate-limited your sending because of your IP's reputation; 4.7.500 is common on new IPs. How to track it with SNDS and recover."
+   },
+   "tr": {
+    "title": "451 4.7.650: Outlook IP itibarı yüzünden geçici sınır",
+    "summary": "451 4.7.650, Outlook.com'un IP'nizin itibarı yüzünden gönderiminizi geçici olarak yavaşlattığını söyler; 4.7.500 de yeni IP'lerde sık görülür. SNDS ile nasıl takip edilir, nasıl düzelir?"
+   },
+   "examples": [
+    "451 4.7.650 The mail server [203.0.113.10] has been temporarily rate limited due to IP reputation. For e-mail delivery information, see https://postmaster.live.com",
+    "451 4.7.500 Server busy. Please try again later from [203.0.113.10]."
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.1.1",
+   "also": [],
+   "kind": "hard",
+   "action": "remove",
+   "url": "https://mailvetted.com/bounce-codes/550-5-1-1",
+   "en": {
+    "title": "550 5.1.1: Recipient address does not exist (user unknown)",
+    "summary": "550 5.1.1 is a permanent error meaning the mailbox you sent to doesn't exist on the receiving server. See the Gmail, Outlook and Yahoo wording and how to protect your list."
+   },
+   "tr": {
+    "title": "550 5.1.1: Alıcı adresi yok (user unknown)",
+    "summary": "550 5.1.1, gönderdiğiniz kutunun alıcı sunucuda olmadığı anlamına gelen kalıcı bir hatadır. Gmail, Outlook, Yahoo'daki metinleri ve listenizi nasıl koruyacağınızı görün."
+   },
+   "examples": [
+    "550-5.1.1 The email account that you tried to reach does not exist. Please try double-checking the recipient's email address for typos or unnecessary spaces. For more information, go to https://support.google.com/mail/?p=NoSuchUser",
+    "550 5.1.1 RESOLVER.ADR.RecipNotFound; not found",
+    "550 5.1.1 <name@icloud.com>: user does not exist",
+    "554 delivery error: dd This user doesn't have a yahoo.com account (name@yahoo.com) [0]",
+    "550 5.1.1 <name@example.com>: Recipient address rejected: User unknown in virtual mailbox table",
+    "550 No Such User Here",
+    "550 Message was not accepted -- invalid mailbox. Local mailbox name@mail.ru is unavailable: user not found"
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.1.2",
+   "also": [
+    "5.4.4",
+    "5.4.310"
+   ],
+   "kind": "hard",
+   "action": "remove",
+   "url": "https://mailvetted.com/bounce-codes/550-5-1-2",
+   "en": {
+    "title": "550 5.1.2: Domain not found",
+    "summary": "550 5.1.2, 5.4.4 and 5.4.310 say the recipient's domain doesn't exist or doesn't accept mail. Why your own server writes this bounce, and what to do."
+   },
+   "tr": {
+    "title": "550 5.1.2: Alan adı bulunamadı (domain not found)",
+    "summary": "550 5.1.2, 5.4.4 ve 5.4.310 alıcının alan adının yok olduğunu ya da mail almadığını söyler. Bu bounce'u neden kendi sunucunuz üretir ve ne yapmalısınız?"
+   },
+   "examples": [
+    "DNS Error: DNS type 'mx' lookup of example.con responded with code NXDOMAIN Domain name not found: example.con",
+    "550 5.4.310 DNS domain example.con does not exist [Message=InfoDomainNonexistent]",
+    "554 5.4.4 SMTPSEND.DNS.NonExistentDomain; nonexistent domain",
+    "Host or domain name not found. Name service error for name=example.con type=A: Host not found",
+    "556 5.1.10 Recipient address has null MX"
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.1.10",
+   "also": [
+    "5.5.0"
+   ],
+   "kind": "hard",
+   "action": "remove",
+   "url": "https://mailvetted.com/bounce-codes/550-5-1-10",
+   "en": {
+    "title": "550 5.1.10 RecipientNotFound: Microsoft 365 bounce fix",
+    "summary": "550 5.1.10 RESOLVER.ADR.RecipientNotFound is Microsoft 365's \"this address isn't in our directory\" error. How to tell a missing mailbox from a configuration mistake."
+   },
+   "tr": {
+    "title": "550 5.1.10: Microsoft 365'te alıcı bulunamadı hatası",
+    "summary": "550 5.1.10 RESOLVER.ADR.RecipientNotFound, Microsoft 365'in \"bu adres rehberimizde yok\" hatasıdır. Ne zaman gerçekten adres yok, ne zaman ayar hatası; nasıl anlarsınız?"
+   },
+   "examples": [
+    "550 5.1.10 RESOLVER.ADR.RecipientNotFound; Recipient name@contoso.com not found by SMTP address lookup",
+    "550 5.5.0 Requested action not taken: mailbox unavailable"
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.2.1",
+   "also": [
+    "4.2.1"
+   ],
+   "kind": "hard",
+   "action": "remove",
+   "url": "https://mailvetted.com/bounce-codes/550-5-2-1",
+   "en": {
+    "title": "550 5.2.1: Account disabled (mailbox disabled)",
+    "summary": "550 5.2.1 means the recipient's account exists but has been disabled or suspended. Gmail's \"account is disabled\" error, how it differs from temporary 4.2.1, and the right call for your list."
+   },
+   "tr": {
+    "title": "550 5.2.1: Hesap devre dışı (mailbox disabled)",
+    "summary": "550 5.2.1, alıcının hesabı var ama kapatılmış ya da askıya alınmış demektir. Gmail'in \"account is disabled\" hatası, geçici 4.2.1 ile farkı ve listeniz için doğru karar."
+   },
+   "examples": [
+    "550-5.2.1 The email account that you tried to reach is disabled. For more information, go to https://support.google.com/mail/?p=DisabledUser",
+    "450-4.2.1 The user you are trying to contact is receiving mail at a rate that prevents additional messages from being delivered. For more information, go to https://support.google.com/mail/?p=ReceivingRate",
+    "550 5.2.1 Mailbox disabled, not accepting messages"
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.4.1",
+   "also": [],
+   "kind": "hard",
+   "action": "remove",
+   "url": "https://mailvetted.com/bounce-codes/550-5-4-1",
+   "en": {
+    "title": "550 5.4.1: Recipient address rejected: Access denied",
+    "summary": "550 5.4.1 Access denied is Microsoft 365 rejecting the recipient at the door. What AS(201806281) means, how it differs from \"Relay Access Denied\", and what to do."
+   },
+   "tr": {
+    "title": "550 5.4.1: Alıcı adresi reddedildi (Access denied)",
+    "summary": "550 5.4.1 Access denied, Microsoft 365'in alıcıyı daha kapıda reddettiği hatadır. AS(201806281) ne demek, \"Relay Access Denied\" ile farkı ne, ne yapmalısınız?"
+   },
+   "examples": [
+    "550 5.4.1 Recipient address rejected: Access denied. AS(201806281) [DM6NAM12FT034.eop-nam12.prod.protection.outlook.com]",
+    "550 5.4.1 Relay Access Denied",
+    "554 5.7.1 <name@example.com>: Relay access denied"
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.7.1",
+   "also": [],
+   "kind": "block",
+   "action": "keep",
+   "url": "https://mailvetted.com/bounce-codes/550-5-7-1",
+   "en": {
+    "title": "550 5.7.1: Message rejected for policy or spam reasons",
+    "summary": "550 5.7.1 is a generic \"not allowed\" code: Outlook's S3150 block, Gmail's spam rejection, a group permission or a relay error. How to tell which one from the text."
+   },
+   "tr": {
+    "title": "550 5.7.1: Mail politika ya da spam gerekçesiyle reddedildi",
+    "summary": "550 5.7.1 genel bir \"izin yok\" kodudur: Outlook'un S3150 engeli, Gmail'in spam reddi, grup izni ya da aktarım hatası olabilir. Metinden hangisi olduğunu nasıl anlarsınız?"
+   },
+   "examples": [
+    "550 5.7.1 Unfortunately, messages from [203.0.113.10] weren't sent. Please contact your Internet service provider since part of their network is on our block list (S3150). You can also refer your provider to http://mail.live.com/mail/troubleshooting.aspx#errors.",
+    "550-5.7.1 [203.0.113.10] Our system has detected that this message is likely unsolicited mail. To reduce the amount of spam sent to Gmail, this message has been blocked. For more information, go to https://support.google.com/mail/?p=UnsolicitedMessageError",
+    "550 5.7.1 RESOLVER.RST.AuthRequired; authentication required",
+    "550 5.7.1 Unable to relay",
+    "550 5.7.1 No such user!",
+    "554 5.7.1 This message does not meet our delivery requirements"
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.7.25",
+   "also": [],
+   "kind": "block",
+   "action": "keep",
+   "url": "https://mailvetted.com/bounce-codes/550-5-7-25",
+   "en": {
+    "title": "550 5.7.25: Sending IP has no reverse DNS (PTR) record",
+    "summary": "550 5.7.25 means Gmail won't accept mail from servers without a reverse DNS (PTR) record, or whose PTR doesn't resolve back to their IP. What PTR is, who adds it, and how to check."
+   },
+   "tr": {
+    "title": "550 5.7.25: Gönderen IP'nin ters DNS (PTR) kaydı yok",
+    "summary": "550 5.7.25, Gmail'in ters DNS (PTR) kaydı olmayan ya da PTR'si kendi IP'sine geri dönmeyen sunuculardan mail almadığını söyler. PTR nedir, kim ekler, nasıl kontrol edilir?"
+   },
+   "examples": [
+    "550-5.7.25 [203.0.113.10] The IP address sending this message does not have a PTR record setup, or the corresponding forward DNS entry does not point to the sending IP. As a policy, Gmail does not accept messages from IPs with missing PTR records.",
+    "550-5.7.1 [2001:db8::25] Our system has detected that this message does not meet IPv6 sending guidelines regarding PTR records and authentication."
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.7.26",
+   "also": [
+    "5.7.9"
+   ],
+   "kind": "block",
+   "action": "keep",
+   "url": "https://mailvetted.com/bounce-codes/550-5-7-26",
+   "en": {
+    "title": "550 5.7.26: Sender unauthenticated (SPF, DKIM, DMARC)",
+    "summary": "550 5.7.26 is Gmail rejecting mail that doesn't pass SPF/DKIM or fails your DMARC policy. How to read the \"Authentication results\" line and fix it."
+   },
+   "tr": {
+    "title": "550 5.7.26: Gönderen doğrulanmadı (SPF, DKIM, DMARC)",
+    "summary": "550 5.7.26, Gmail'in SPF/DKIM'i geçmeyen ya da DMARC politikanıza takılan mailleri reddettiği hatadır. Metindeki \"Authentication results\" satırı nasıl okunur, nasıl düzeltilir?"
+   },
+   "examples": [
+    "550-5.7.26 This mail has been blocked because the sender is unauthenticated. Gmail requires all senders to authenticate with either SPF or DKIM. Authentication results: DKIM = did not pass SPF [example.com] with ip: [203.0.113.10] = did not pass",
+    "550-5.7.26 Unauthenticated email from example.com is not accepted due to domain's DMARC policy. Please contact the administrator of example.com domain if this was a legitimate mail. To learn about the DMARC initiative, go to https://support.google.com/mail/?p=DmarcRejection",
+    "550 5.7.9 This mail has been blocked because the sender is unauthenticated. Yahoo requires all senders to authenticate with either SPF or DKIM."
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.7.509",
+   "also": [],
+   "kind": "block",
+   "action": "keep",
+   "url": "https://mailvetted.com/bounce-codes/550-5-7-509",
+   "en": {
+    "title": "550 5.7.509: Microsoft DMARC reject error and fix",
+    "summary": "550 5.7.509 is Microsoft rejecting your mail because your domain's DMARC policy is p=reject and the message failed DMARC. How to find the source that isn't passing."
+   },
+   "tr": {
+    "title": "550 5.7.509: Microsoft DMARC reddi (DMARC policy of reject)",
+    "summary": "550 5.7.509, Microsoft'un alan adınızın DMARC politikası p=reject olduğu ve mail DMARC'ı geçemediği için reddettiği hatadır. Hangi kaynağınız geçmiyor, nasıl bulursunuz?"
+   },
+   "examples": [
+    "550 5.7.509 Access denied, sending domain example.com does not pass DMARC verification and has a DMARC policy of reject."
+   ]
+  },
+  {
+   "code": "550",
+   "enhanced": "5.7.515",
+   "also": [],
+   "kind": "block",
+   "action": "keep",
+   "url": "https://mailvetted.com/bounce-codes/550-5-7-515",
+   "en": {
+    "title": "550 5.7.515: Outlook bulk sender authentication error",
+    "summary": "550 5.7.515 is Outlook.com rejecting mail from domains that send more than 5,000 messages a day without meeting its SPF, DKIM and DMARC requirements."
+   },
+   "tr": {
+    "title": "550 5.7.515: Outlook toplu gönderici kimlik hatası",
+    "summary": "550 5.7.515, Outlook.com'un günde 5.000'den fazla mail gönderen alan adlarından istediği SPF, DKIM ve DMARC şartını karşılamayan maili reddettiği hatadır."
+   },
+   "examples": [
+    "550 5.7.515 Access denied, sending domain [example.com] doesn't meet the required authentication level."
+   ]
+  },
+  {
+   "code": "552",
+   "enhanced": "5.2.2",
+   "also": [
+    "4.2.2"
+   ],
+   "kind": "soft",
+   "action": "retry",
+   "url": "https://mailvetted.com/bounce-codes/552-5-2-2",
+   "en": {
+    "title": "552 5.2.2: Recipient's mailbox is full (over quota)",
+    "summary": "552 5.2.2 and 452 4.2.2 mean the recipient's mailbox is full. Is it permanent or temporary, how many times to retry, and when to remove the address?"
+   },
+   "tr": {
+    "title": "552 5.2.2: Alıcının kutusu dolu (mailbox full, over quota)",
+    "summary": "552 5.2.2 ve 452 4.2.2, alıcının kutusunun dolu olduğunu söyler. Kalıcı mı geçici mi, kaç kez denemeli, ne zaman listeden çıkarmalı?"
+   },
+   "examples": [
+    "552-5.2.2 The email account that you tried to reach is over quota. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaPerm",
+    "452-4.2.2 The email account that you tried to reach is over quota. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaTemp",
+    "554 5.2.2 mailbox full; STOREDRV.Deliver.Exception:QuotaExceededException.MapiExceptionShutoffQuotaExceeded",
+    "552 5.2.2 <name@example.com> Quota exceeded (mailbox for user is full)"
+   ]
+  },
+  {
+   "code": "554",
+   "enhanced": "5.7.1",
+   "also": [
+    "5.7.0"
+   ],
+   "kind": "block",
+   "action": "keep",
+   "url": "https://mailvetted.com/bounce-codes/554-5-7-1",
+   "en": {
+    "title": "554 5.7.1: Your IP is blacklisted (Spamhaus, Barracuda)",
+    "summary": "554 5.7.1 \"Client host blocked using zen.spamhaus.org\" means your sending IP is on a blacklist. Which list, how serious it is, and how to get off it."
+   },
+   "tr": {
+    "title": "554 5.7.1: IP'niz kara listede (Spamhaus, Barracuda)",
+    "summary": "554 5.7.1 \"Client host blocked using zen.spamhaus.org\" gönderim IP'nizin bir kara listede olduğunu söyler. Hangi liste, ne kadar ciddi, nasıl çıkılır?"
+   },
+   "examples": [
+    "554 5.7.1 Service unavailable; Client host [203.0.113.10] blocked using zen.spamhaus.org; https://www.spamhaus.org/query/ip/203.0.113.10",
+    "554 Service unavailable; Client host [203.0.113.10] blocked using Barracuda Reputation; http://www.barracudanetworks.com/reputation/?pr=1&ip=203.0.113.10",
+    "553 5.7.1 [BL21] Connections will not be accepted from 203.0.113.10, because the ip is in Spamhaus's list; see https://postmaster.yahooinc.com/error-codes",
+    "554 5.7.1 [CS01] Message rejected due to local policy. Please visit https://support.apple.com/en-us/HT204137",
+    "554 Blocked - see https://ipcheck.proofpoint.com/?ip=203.0.113.10"
+   ]
+  }
+ ],
+ "strong": [
+  {
+   "pattern": "null mx",
+   "code": "550",
+   "enhanced": "5.1.2"
+  },
+  {
+   "pattern": "\\bS31[45]0\\b|on our block list",
+   "code": "550",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "5\\.7\\.515\\b|required authentication level",
+   "code": "550",
+   "enhanced": "5.7.515"
+  },
+  {
+   "pattern": "5\\.7\\.509\\b|does not pass DMARC verification",
+   "code": "550",
+   "enhanced": "5.7.509"
+  },
+  {
+   "pattern": "5\\.7\\.26\\b|DmarcRejection|due to (?:the )?domain'?s DMARC policy|sender is unauthenticated",
+   "code": "550",
+   "enhanced": "5.7.26"
+  },
+  {
+   "pattern": "5\\.7\\.25\\b|does not have a PTR record|IPv6 sending guidelines",
+   "code": "550",
+   "enhanced": "5.7.25"
+  },
+  {
+   "pattern": "4\\.7\\.28\\b|UnsolicitedRateLimitError|unusual rate of unsolicited",
+   "code": "421",
+   "enhanced": "4.7.28"
+  },
+  {
+   "pattern": "4\\.7\\.650\\b|4\\.7\\.500\\b|rate limited due to IP reputation|Server busy\\. Please try again later",
+   "code": "451",
+   "enhanced": "4.7.650"
+  },
+  {
+   "pattern": "\\bTSS\\d\\d\\b|deferred due to unexpected volume|will be permanently deferred",
+   "code": "421",
+   "enhanced": "4.7.0"
+  },
+  {
+   "pattern": "gr[ae]y ?list|Internal resource temporarily unavailable",
+   "code": "451",
+   "enhanced": "4.7.1"
+  },
+  {
+   "pattern": "No such user!",
+   "code": "550",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "UnsolicitedMessageError|likely unsolicited mail|RESOLVER\\.RST\\.AuthRequired|Unable to relay",
+   "code": "550",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "AS\\(\\d{6,12}\\)|Recipient address rejected: Access denied|Relay access denied|relaying (?:blocked|denied)|relay(?:ing)? (?:not permitted|prohibited)|do not relay",
+   "code": "550",
+   "enhanced": "5.4.1"
+  },
+  {
+   "pattern": "RecipientNotFound|(?<![\\d.])5\\.1\\.10\\b",
+   "code": "550",
+   "enhanced": "5.1.10"
+  },
+  {
+   "pattern": "blocked using|spamhaus|barracuda|spamcop|\\[BL\\d+\\]|\\[CS0\\d\\]|ipcheck\\.proofpoint|\\bDNSBL\\b|\\bRBL\\b",
+   "code": "554",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "NXDOMAIN|NonExistentDomain|(?<![\\d.])5\\.4\\.310\\b|Host or domain name not found|Domain name not found",
+   "code": "550",
+   "enhanced": "5.1.2"
+  },
+  {
+   "pattern": "DisabledUser|account that you tried to reach is disabled|ReceivingRate|receiving mail at a rate",
+   "code": "550",
+   "enhanced": "5.2.1"
+  },
+  {
+   "pattern": "OverQuota|QuotaExceeded|over quota|quota exceeded|out of storage",
+   "code": "552",
+   "enhanced": "5.2.2"
+  },
+  {
+   "pattern": "NoSuchUser|RecipNotFound|doesn't have a \\S+ account|No Such User Here",
+   "code": "550",
+   "enhanced": "5.1.1"
+  }
+ ],
+ "weak": [
+  {
+   "pattern": "domain\\b.{0,80}\\b(?:does not|doesn't) exist|unknown domain|unrouteable|no mail hosts for domain|no such domain|bad destination system",
+   "code": "550",
+   "enhanced": "5.1.2"
+  },
+  {
+   "pattern": "mailbox (?:is )?full|insufficient (?:system )?storage|mailbox size limit",
+   "code": "552",
+   "enhanced": "5.2.2"
+  },
+  {
+   "pattern": "(?:account|mailbox|user) (?:is |has been )?(?:disabled|suspended|inactive)",
+   "code": "550",
+   "enhanced": "5.2.1"
+  },
+  {
+   "pattern": "(?:sender|recipient|domain|address|@\\S+)\\s+(?:domain\\s+)?(?:is\\s+)?black ?listed",
+   "code": "550",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "black ?list|block ?list|blocked by|listed (?:in|on|at)|(?:bad|poor|low) reputation",
+   "code": "554",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "\\bSPF\\b|\\bDKIM\\b|\\bDMARC\\b|unauthenticated",
+   "code": "550",
+   "enhanced": "5.7.26"
+  },
+  {
+   "pattern": "\\bPTR\\b|reverse DNS|rDNS",
+   "code": "550",
+   "enhanced": "5.7.25"
+  },
+  {
+   "pattern": "rate limit|too many (?:connections|messages)|try again later|temporarily deferred|throttl",
+   "code": "421",
+   "enhanced": "4.7.0"
+  },
+  {
+   "pattern": "\\bspams?\\b|unsolicited|policy|not authorized|rejected for policy|authentication required",
+   "code": "550",
+   "enhanced": "5.7.1"
+  },
+  {
+   "pattern": "does not exist|doesn't exist|user unknown|unknown user|no such (?:user|mailbox|recipient)|invalid (?:mailbox|recipient)|recipient not found|user not found|mailbox not found|mailbox unavailable|(?<!sender )address rejected|unknown recipient",
+   "code": "550",
+   "enhanced": "5.1.1"
+  }
+ ],
+ "enhanced_code_regex": "(?<![\\d.])([245])\\.(\\d{1,3})\\.(\\d{1,3})(?!\\.?\\d)",
+ "basic_code_regex": "(?<![\\d.])([245]\\d\\d)(?=[\\s\\-]|$)",
+ "status": {
+  "class": {
+   "2": {
+    "en": "Success: the message was delivered.",
+    "tr": "Başarılı: mail teslim edildi."
+   },
+   "4": {
+    "en": "Temporary failure: your server keeps the message and retries (soft bounce).",
+    "tr": "Geçici hata: sunucunuz maili tutar ve tekrar dener (soft bounce)."
+   },
+   "5": {
+    "en": "Permanent failure: sending again the same way won't work (hard bounce or rejection).",
+    "tr": "Kalıcı hata: aynı şekilde tekrar göndermek işe yaramaz (hard bounce ya da ret)."
+   }
+  },
+  "subject": {
+   "0": {
+    "en": "Other or undefined",
+    "tr": "Belirsiz / diğer"
+   },
+   "1": {
+    "en": "Addressing: a problem with the recipient or sender address",
+    "tr": "Adres: alıcı ya da gönderen adresinde sorun"
+   },
+   "2": {
+    "en": "Mailbox: a problem with the recipient's mailbox",
+    "tr": "Kutu: alıcının posta kutusunda sorun"
+   },
+   "3": {
+    "en": "Mail system: a problem with the receiving server",
+    "tr": "Mail sistemi: alıcı sunucuda sorun"
+   },
+   "4": {
+    "en": "Network and routing: the server couldn't be reached",
+    "tr": "Ağ ve yönlendirme: sunucuya ulaşılamadı"
+   },
+   "5": {
+    "en": "Protocol: a problem in the SMTP conversation",
+    "tr": "Protokol: SMTP konuşmasında sorun"
+   },
+   "6": {
+    "en": "Content: the message format or an attachment",
+    "tr": "İçerik: mailin biçimi ya da eki"
+   },
+   "7": {
+    "en": "Security or policy: the sender was rejected",
+    "tr": "Güvenlik ve politika: gönderen reddedildi"
+   }
+  },
+  "detail": {
+   "1.1": {
+    "en": "Bad destination mailbox address",
+    "tr": "Alıcı kutusu yok"
+   },
+   "1.2": {
+    "en": "Bad destination system address",
+    "tr": "Alıcı alan adı / sistem bulunamadı"
+   },
+   "1.3": {
+    "en": "Bad destination mailbox address syntax",
+    "tr": "Alıcı adresinin yazımı hatalı"
+   },
+   "1.4": {
+    "en": "Destination mailbox address ambiguous",
+    "tr": "Alıcı adresi belirsiz (birden fazla eşleşme)"
+   },
+   "1.6": {
+    "en": "Destination mailbox has moved, no forwarding address",
+    "tr": "Kutu taşınmış, yönlendirme yok"
+   },
+   "1.7": {
+    "en": "Bad sender's mailbox address syntax",
+    "tr": "Gönderen adresinin yazımı hatalı"
+   },
+   "1.8": {
+    "en": "Bad sender's system address",
+    "tr": "Gönderen alan adı geçersiz"
+   },
+   "1.10": {
+    "en": "Recipient address has null MX",
+    "tr": "Alıcı alan adı mail almıyor (null MX)"
+   },
+   "2.0": {
+    "en": "Other or undefined mailbox status",
+    "tr": "Kutuda belirsiz sorun"
+   },
+   "2.1": {
+    "en": "Mailbox disabled, not accepting messages",
+    "tr": "Kutu devre dışı"
+   },
+   "2.2": {
+    "en": "Mailbox full",
+    "tr": "Kutu dolu"
+   },
+   "2.3": {
+    "en": "Message length exceeds administrative limit",
+    "tr": "Mail boyutu kutunun sınırını aşıyor"
+   },
+   "2.4": {
+    "en": "Mailing list expansion problem",
+    "tr": "Posta listesi genişletme sorunu"
+   },
+   "3.0": {
+    "en": "Other or undefined mail system status",
+    "tr": "Alıcı sunucuda belirsiz sorun"
+   },
+   "3.1": {
+    "en": "Mail system full",
+    "tr": "Alıcı sunucunun diski dolu"
+   },
+   "3.2": {
+    "en": "System not accepting network messages",
+    "tr": "Sunucu şu an mail kabul etmiyor"
+   },
+   "3.4": {
+    "en": "Message too big for system",
+    "tr": "Mail, sistem için çok büyük"
+   },
+   "3.5": {
+    "en": "System incorrectly configured",
+    "tr": "Sunucu yanlış yapılandırılmış"
+   },
+   "4.0": {
+    "en": "Other or undefined network or routing status",
+    "tr": "Ağ ya da yönlendirmede belirsiz sorun"
+   },
+   "4.1": {
+    "en": "No answer from host",
+    "tr": "Sunucu cevap vermedi"
+   },
+   "4.2": {
+    "en": "Bad connection",
+    "tr": "Bağlantı koptu"
+   },
+   "4.3": {
+    "en": "Directory server failure",
+    "tr": "DNS / dizin sunucusu hatası"
+   },
+   "4.4": {
+    "en": "Unable to route",
+    "tr": "Yönlendirilemedi (alan adı ya da MX yok)"
+   },
+   "4.5": {
+    "en": "Mail system congestion",
+    "tr": "Sunucu yoğun"
+   },
+   "4.6": {
+    "en": "Routing loop detected",
+    "tr": "Yönlendirme döngüsü"
+   },
+   "4.7": {
+    "en": "Delivery time expired",
+    "tr": "Teslim süresi doldu"
+   },
+   "5.0": {
+    "en": "Other or undefined protocol status",
+    "tr": "Protokolde belirsiz sorun"
+   },
+   "5.1": {
+    "en": "Invalid command",
+    "tr": "Geçersiz komut"
+   },
+   "5.2": {
+    "en": "Syntax error",
+    "tr": "Söz dizimi hatası"
+   },
+   "5.3": {
+    "en": "Too many recipients",
+    "tr": "Çok fazla alıcı"
+   },
+   "5.4": {
+    "en": "Invalid command arguments",
+    "tr": "Geçersiz komut parametresi"
+   },
+   "6.0": {
+    "en": "Other or undefined media error",
+    "tr": "İçerikte belirsiz sorun"
+   },
+   "6.1": {
+    "en": "Media not supported",
+    "tr": "İçerik türü desteklenmiyor"
+   },
+   "7.0": {
+    "en": "Other or undefined security status",
+    "tr": "Güvenlik ya da politikada belirsiz sorun"
+   },
+   "7.1": {
+    "en": "Delivery not authorized, message refused",
+    "tr": "Teslim izni yok, mail reddedildi"
+   },
+   "7.2": {
+    "en": "Mailing list expansion prohibited",
+    "tr": "Posta listesine gönderim yasak"
+   },
+   "7.7": {
+    "en": "Message integrity failure",
+    "tr": "Mail bütünlüğü bozuk"
+   },
+   "7.8": {
+    "en": "Authentication credentials invalid",
+    "tr": "Giriş bilgileri geçersiz (SMTP AUTH)"
+   },
+   "7.9": {
+    "en": "Authentication mechanism is too weak",
+    "tr": "Giriş yöntemi çok zayıf"
+   },
+   "7.20": {
+    "en": "No passing DKIM signature found",
+    "tr": "Geçerli DKIM imzası yok"
+   },
+   "7.21": {
+    "en": "No acceptable DKIM signature found",
+    "tr": "Kabul edilebilir DKIM imzası yok"
+   },
+   "7.22": {
+    "en": "No valid author-matched DKIM signature found",
+    "tr": "Gönderen alan adıyla eşleşen geçerli DKIM yok"
+   },
+   "7.23": {
+    "en": "SPF validation failed",
+    "tr": "SPF doğrulaması başarısız"
+   },
+   "7.24": {
+    "en": "SPF validation error",
+    "tr": "SPF doğrulamasında hata"
+   },
+   "7.25": {
+    "en": "Reverse DNS validation failed",
+    "tr": "Ters DNS (PTR) doğrulaması başarısız"
+   },
+   "7.26": {
+    "en": "Multiple authentication checks failed",
+    "tr": "Birden fazla kimlik doğrulama başarısız"
+   },
+   "7.27": {
+    "en": "Sender address has null MX",
+    "tr": "Gönderen alan adı mail almıyor (null MX)"
+   }
+  },
+  "basic_reply": {
+   "421": {
+    "en": "Service not available, closing the connection (temporary).",
+    "tr": "Sunucu şu an hizmet veremiyor, bağlantıyı kapatıyor (geçici)."
+   },
+   "450": {
+    "en": "Mailbox temporarily unavailable (busy or greylisted).",
+    "tr": "Kutu şu an kullanılamıyor (geçici; meşgul ya da gri liste)."
+   },
+   "451": {
+    "en": "Local error in processing; it will be retried.",
+    "tr": "Sunucuda geçici bir işlem hatası; tekrar denenir."
+   },
+   "452": {
+    "en": "Insufficient storage (temporary).",
+    "tr": "Sunucuda ya da kutuda yer yok (geçici)."
+   },
+   "500": {
+    "en": "Command not recognized.",
+    "tr": "Komut anlaşılmadı."
+   },
+   "501": {
+    "en": "Syntax error in parameters.",
+    "tr": "Komutun parametresi hatalı."
+   },
+   "502": {
+    "en": "Command not implemented.",
+    "tr": "Komut desteklenmiyor."
+   },
+   "503": {
+    "en": "Bad sequence of commands.",
+    "tr": "Komutlar yanlış sırada."
+   },
+   "550": {
+    "en": "Requested action not taken: mailbox unavailable or not allowed by policy.",
+    "tr": "İstek reddedildi: kutu yok ya da politika gereği izin yok."
+   },
+   "551": {
+    "en": "User not local.",
+    "tr": "Kullanıcı bu sunucuda değil."
+   },
+   "552": {
+    "en": "Exceeded storage allocation.",
+    "tr": "Kutunun ya da sunucunun sınırı aşıldı."
+   },
+   "553": {
+    "en": "Mailbox name not allowed.",
+    "tr": "Adres kabul edilmedi (biçim ya da politika)."
+   },
+   "554": {
+    "en": "Transaction failed (often policy or a blacklist).",
+    "tr": "İşlem başarısız (çoğunlukla politika ya da kara liste)."
+   },
+   "556": {
+    "en": "Domain does not accept mail.",
+    "tr": "Alan adı mail kabul etmiyor."
+   }
+  }
+ }
+}

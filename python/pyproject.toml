@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bounce-reason"
+dynamic = ["version"]
+description = "Explains SMTP bounce messages: the code, whether to remove the address (hard bounce) or retry, and how to fix it. Offline."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Mailvetted", email = "support@mailvetted.com" }]
+keywords = ["bounce", "smtp", "email", "dsn", "hard bounce", "soft bounce", "deliverability", "ndr"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Communications :: Email",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/mailvetted/bounce-reason"
+Issues = "https://github.com/mailvetted/bounce-reason/issues"
+"Bounce code dictionary" = "https://mailvetted.com/bounce-codes"
+
+[tool.hatch.version]
+path = "src/bounce_reason/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bounce_reason"]
